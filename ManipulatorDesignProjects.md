@@ -7,4 +7,4 @@ Under construction...
 1. [TeleoperatedSpaceManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
 2. [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
 
-**Step 3.** 
+**Step 3.** TODO
