@@ -1,6 +1,6 @@
 Under construction...
 
-**Step 1.** Form groups of 2-3 students (4 allowed but not preferred).
+**Step 1.** Form teams of 2-3 students (4 allowed but not preferred). Pick a team name!
 
 **Step 2.** As a team, pick your preferred project challenge from the list below:
 
