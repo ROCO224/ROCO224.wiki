@@ -2,6 +2,6 @@
 
 ![Orbital Sciences’ Cygnus cargo craft attached to the end of the Canadarm2 robotic arm. Image: NASA.](https://www.nasa.gov/sites/default/files/iss040e069582_0.jpg)
 
-**Goal:** Your goal is to design a small robot manipulator for space teleoperation, and simulate the limited camera views and time-delay in the human-robot control loop. The arm design should be emulating the design of typical space manipulators but at a small scale, see for example the [Dextre](https://www.nasa.gov/mission_pages/station/structure/elements/dextre.html#.WoQd7q5l-Uk), [Canadarm2](http://www.asc-csa.gc.ca/eng/iss/canadarm2/Default.asp) and the old [Shuttle Remote Manipulator System: SRMS](http://iss.jaxa.jp/iss/3a/orb_rms_e.html).
+**Goal:** Your goal is to design a small robot manipulator for space teleoperation (for 1-G environment, sorry no spaceflight possible during duration of this project), and simulate the limited camera views and time-delay in the human-robot control loop. The arm design should be emulating the design of typical space manipulators but at a small scale, see for example the [Dextre](https://www.nasa.gov/mission_pages/station/structure/elements/dextre.html#.WoQd7q5l-Uk), [Canadarm2](http://www.asc-csa.gc.ca/eng/iss/canadarm2/Default.asp) and the old [Shuttle Remote Manipulator System: SRMS](http://iss.jaxa.jp/iss/3a/orb_rms_e.html).
 
 **Constraints:** TODO
