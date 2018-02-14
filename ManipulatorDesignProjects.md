@@ -8,5 +8,6 @@ Under construction...
 
 1. [TeleoperatedSpaceManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
 2. [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
+3. [TheInterchangeableEnd-Effector](https://github.com/ROCO224/ROCO224/wiki/%233_TheInterchangeableEnd-Effector)
 
 **Step 4.** TODO
