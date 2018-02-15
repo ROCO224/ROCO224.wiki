@@ -3,7 +3,7 @@ The computers in SMB3XX (at least 303B and 307) now dual-boot Windows and Ubuntu
 Simply restart the computer and select Ubuntu from the GRUB menu with the arrow keys. Note that this is the second menu popping up during the boot sequence. The default is Windows.
 
 The Ubuntu partitions have been setup with the following:
-* Robot Operating System (ROS) Indigo
+* Robot Operating System (ROS) Kinetic
     * Arbotix package: http://wiki.ros.org/arbotix
     * Dynamixel package: http://wiki.ros.org/dynamixel_motor
     * MoveIt! package: http://moveit.ros.org/
