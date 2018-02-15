@@ -11,7 +11,11 @@ Follow steps below to get started:
 1. [TeleoperatedSpaceManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
 2. [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
 3. [TheInterchangeableEnd-Effector](https://github.com/ROCO224/ROCO224/wiki/%233_TheInterchangeableEnd-Effector)
+4. Define your own challenge. This will require you to with a document for a similar page as above for your challenge, and get approval from the module staff. Deadline: 1 week from project launch lab. Email proposal to Daniel: daniel.hernandez@plymouth.ac.uk
 
-**Step 4.** Communicate your choice by TODO
+**Step 4.** Communicate your choice by emailing Daniel: daniel.hernandez@plymouth.ac.uk with the following:
+1. Group name
+2. Group members
+3. Group challenge chosen
 
 The requirements and mark potential for your solution can be found below: TODO
