@@ -18,4 +18,5 @@ Follow steps below to get started:
 * Group members
 * Group challenge chosen
 
-The requirements and mark potential for your solution can be found below: TODO
+The requirements and mark potential for your solution can be found below (subject to minor adjustments):
+TBA
