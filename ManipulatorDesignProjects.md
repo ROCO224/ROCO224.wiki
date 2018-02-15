@@ -12,6 +12,6 @@ Follow steps below to get started:
 2. [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
 3. [TheInterchangeableEnd-Effector](https://github.com/ROCO224/ROCO224/wiki/%233_TheInterchangeableEnd-Effector)
 
-**Step 4.** Communicate your choice by TOOD
+**Step 4.** Communicate your choice by TODO
 
 The requirements and mark potential for your solution can be found below: TODO
