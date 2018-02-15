@@ -14,8 +14,8 @@ Follow steps below to get started:
 4. Define your own challenge. This will require you to with a document for a similar page as above for your challenge, and get approval from the module staff. Deadline: 1 week from project launch lab. Email proposal to Daniel: daniel.hernandez@plymouth.ac.uk
 
 **Step 4.** Communicate your choice by emailing Daniel: daniel.hernandez@plymouth.ac.uk with the following:
-1. Group name
-2. Group members
-3. Group challenge chosen
+* Group name
+* Group members
+* Group challenge chosen
 
 The requirements and mark potential for your solution can be found below: TODO
