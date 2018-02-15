@@ -1,4 +1,4 @@
-The computers in SMB3XX (at least 303B and 307) now dual-boot Windows and Ubuntu TBA!
+The computers in SMB3XX (at least 303B and 307) now dual-boot Windows and Ubuntu 16.04!
 
 Simply restart the computer and select Ubuntu from the GRUB menu with the arrow keys. Note that this is the second menu popping up during the boot sequence. The default is Windows.
 
