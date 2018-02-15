@@ -17,7 +17,8 @@ Follow steps below to get started:
 * Group name
 * Group members
 * Group challenge chosen
-Deadline: 1 week from project launch lab, Friday 23rd of February
+
+**Deadline:** 1 week from project launch lab, Friday 23rd of February
 
 The requirements and mark potential for your solution can be found below (subject to minor adjustments):
 TBA
