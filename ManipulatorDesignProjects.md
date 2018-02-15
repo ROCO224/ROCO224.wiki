@@ -1,4 +1,4 @@
-This page describes the specifics of the coursework **Design and Control of Manipulators** (60% of coursework marks) for ROCO 224 2017/2018. See coursework document on the DLE for official requirements for the report etc.
+This page describes the specifics of the coursework **Design and Control of Manipulators** (60% of coursework marks) for ROCO224 2017/2018. See coursework document on the DLE for official requirements for the report etc.
 
 Follow steps below to get started:
 
