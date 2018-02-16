@@ -11,7 +11,10 @@ Follow steps below to get started:
 1. [TeleoperatedSpaceManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
 2. [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
 3. [TheInterchangeableEnd-Effector](https://github.com/ROCO224/ROCO224/wiki/%233_TheInterchangeableEnd-Effector)
-4. Define your own challenge. This will require you to write a document for a similar page as above for your challenge, and get approval from the module staff quickly. Email proposal to Daniel: daniel.hernandez@plymouth.ac.uk
+4. [RedundantFreedomArm](https://github.com/ROCO224/ROCO224/wiki/%234_RedundantFreedomArm)
+5. [CollaborativeRobots](https://github.com/ROCO224/ROCO224/wiki/%235_CollaborativeRobots)
+6. [VisualServoingTrackingRobot](https://github.com/ROCO224/ROCO224/wiki/%236_VisualServoingTrackingRobot)
+7. Define your own challenge. This will require you to write a document for a similar page as above for your challenge, and get approval from the module staff quickly. Email proposal to Daniel: daniel.hernandez@plymouth.ac.uk
 
 **Step 4.** Communicate your choice by emailing Daniel: daniel.hernandez@plymouth.ac.uk with the following:
 * Group name
