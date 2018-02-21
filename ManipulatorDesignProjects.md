@@ -23,6 +23,6 @@ Follow steps below to get started:
 * Group members
 * Group challenge chosen
 
-**Deadline:** 1 week after project launch lab, so Friday 23rd of February
+**Deadline:** Tuesday 27th of February (**updated**)
 
 The requirements and mark potential for your solution will be announced here soon...
