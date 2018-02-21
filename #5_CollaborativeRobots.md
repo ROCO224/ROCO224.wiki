@@ -13,7 +13,6 @@ Some examples of force limited robots models: Universal Robots (UR3, UR5, UR10),
 Read [What Does Collaborative Robot Mean ?](https://blog.robotiq.com/what-does-collaborative-robot-mean)
 
 
-**Goals:** Design a robot manipulator for collaborative work with humans. 
+**Goals:** Design a robot manipulator for collaborative work with humans, on a simplified task (this is complex stuff!). 
 
-**Constraints:**
-
+**Constraints:** Use simple and cheap sensors, that do not add drastically to cost nor complexity of arm. For example, you could include a simple pressure sensor in the hand of your robot arm to enable it to sense the force acting on an object held, and respond accordingly (in one direction at least).
