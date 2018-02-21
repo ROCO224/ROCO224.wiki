@@ -1,5 +1,7 @@
 **Background:** A redundant manipulator has more than six degrees of freedom (DOF) which means that it has additional DOF that allow the configuration of the robot to change while it holds its end-effector in a fixed position and orientation.  Redundant robots can also fully position/orientate their tool in a given position. But while 6-axis robots can only have one posture for one given tool position, redundant robots can accommodate a given tool position under different postures. This is just like the human arm that can hold a fixed handle while moving the shoulder and elbow joints.
 
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjTio-YrLfZAhURDuwKHckGAqEQjRwIBw&url=https%3A%2F%2Fwww.nasa.gov%2Fcontent%2Fastronaut-chris-cassidy-and-robonaut-2-1&psig=AOvVaw3OHcRhTS3AkKaKk3dOdErZ&ust=1519314061386973)
+
 This is useful for example when avoiding obstacles while reaching for an object. A typical redundant manipulator has seven joints, for example three at the shoulder, one elbow joint and three at the wrist. This manipulator can move its elbow while it maintains a specific position and orientation of its end-effector. A snake robot has many more than six degrees of freedom and is often called hyper-redundant.
 
 **Goals:** Design a robot manipulator with redundant degrees of freedom (seven or more joints).
