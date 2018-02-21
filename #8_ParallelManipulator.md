@@ -6,4 +6,4 @@
 
 **Goals:** Design a parallel manipulator that consists of 2 serial chains, each of 4 DOF, enabling at least full positional control of the end-effector.
 
-**Constraints:** Pick a suitable task for such a manipulator, for example one where a compact robot is needed to lift a heavy load, perhaps hanging down?
+**Constraints:** Pick a suitable task for such a manipulator, for example one where a compact robot is needed to lift a heavy load, perhaps hanging down? Assume you have revolute joints only, as using Dynamixels(?)
