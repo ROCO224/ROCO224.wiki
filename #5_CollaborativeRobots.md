@@ -15,4 +15,4 @@ Read [What Does Collaborative Robot Mean ?](https://blog.robotiq.com/what-does-c
 
 **Goals:** Design a robot manipulator for collaborative work with humans, on a simplified task (this is complex stuff!). 
 
-**Constraints:** Use simple and cheap sensors, that do not add drastically to cost nor complexity of arm. For example, you could include a simple pressure sensor in the hand of your robot arm to enable it to sense the force acting on an object held, and respond accordingly (in one direction at least). Or, add a button near the end-effector that switches robot into a trajectory-recording mode.
+**Constraints:** Use simple and cheap sensors, that do not add drastically to cost nor complexity of arm. For example, you could include a simple pressure sensor in the hand of your robot arm to enable it to sense the force acting on an object held, and respond accordingly (in one direction at least). Or, add a button near the end-effector that switches the robot into a trajectory-recording mode.
