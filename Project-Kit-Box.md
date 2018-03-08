@@ -3,11 +3,17 @@ For your project you will receive a dynamixel kit which contains the following:
 **1x SMPS2Dynamixel**
 
 **1x 12V 5A Power Supply Brick**
+
 **1x IEC C14 Male Mains Lead “Kettle Plug”**
+
 **1x “u” Aluminium Bracket**
+
 **1x “straight” Aluminium Bracket**
+
 **7x RX-28 Dynamixels**
+
 **6x 4-Pin Dynamixel Cables**
+
 
 The brackets and 5 Dynamixels will come arranged in a standard 5-DoF arm configuration. You will then have a spare 2 Dynamixels and 2 Cables.
 
