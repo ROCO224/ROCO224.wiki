@@ -50,4 +50,40 @@ This page lists the student groups for the **Design and Control of Manipulators*
 * Challenge:
    * [RedundantFreedomArm](https://github.com/ROCO224/ROCO224/wiki/%234_RedundantFreedomArm)
 
+7. **Schenkstone**
+* Members:
+   * Michael Schenk
+   * Malachi Shepstone
+* Challenge:
+   * [RobotHand](https://github.com/ROCO224/ROCO224/wiki/%237_RobotHand)
+
+8. **RedAllen**
+* Members:
+   * Peter Allen
+   * William Redhead
+* Challenge:
+   * [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
+
+9. **Boks**
+* Members:
+   * Wing Chan
+   * Nicholas Corio
+   * Nicholas Frederick-Preece
+* Challenge:
+   * [VisualServoingTrackingRobot](https://github.com/ROCO224/ROCO224/wiki/%236_VisualServoingTrackingRobot)
+
+10. **Sojourner**
+* Members:
+   * Ben Gordon
+   * Joel Pallent
+* Challenge:
+   * [MarsRover](https://github.com/NodrogJRB/ROCO224/blob/master/MarsRoverSpec.md)
+
+11. **Tenticles**
+* Members:
+   * Zbigniew Druzbacki
+   * Alex Dooley
+   * Obriel Mariga
+* Challenge:
+   * [RobotHand](https://github.com/ROCO224/ROCO224/wiki/%237_RobotHand)
 
