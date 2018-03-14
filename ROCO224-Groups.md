@@ -32,6 +32,22 @@ This page lists the student groups for the **Design and Control of Manipulators*
 * Challenge:
    * [TeleoperatedSpaceManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
 
+5. **ERROR 404**
+* Members:
+   * Jonathan Wheadon
+   * Courtney Gogay
+   * Glynn Moody
+   * Amy Roberts 
+* Challenge:
+   * [VisualServoingTrackingRobot](https://github.com/ROCO224/ROCO224/wiki/%236_VisualServoingTrackingRobot)
 
+6. **Rossumovi Roboti**
+* Members:
+   * Faisal Fazal-Ur-Rehman
+   * Robert Grainger
+   * Jack Gell
+   * Spencer Perdomo-Davies 
+* Challenge:
+   * [RedundantFreedomArm](https://github.com/ROCO224/ROCO224/wiki/%234_RedundantFreedomArm)
 
 
