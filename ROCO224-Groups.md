@@ -61,6 +61,7 @@ This page lists the student groups for the **Design and Control of Manipulators*
 * Members:
    * Peter Allen
    * William Redhead
+   * Harry Jacobs
 * Challenge:
    * [PickAndPlace](https://github.com/ROCO224/ROCO224/wiki/%232_PickAndPlace)
 
