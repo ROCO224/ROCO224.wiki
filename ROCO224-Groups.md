@@ -15,4 +15,4 @@ This page lists the student groups for the **Design and Control of Manipulators*
    * Ijaas Imtajali
    * Alex McClellan
 * Challenge:
-   * [ParallelManipulator](https://github.com/ROCO224/ROCO224/wiki/%231_TeleoperatedSpaceManipulator)
+   * [ParallelManipulator](https://github.com/ROCO224/ROCO224/wiki/%238_ParallelManipulator)
