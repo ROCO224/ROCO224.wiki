@@ -37,3 +37,5 @@ The projects are evaluated through your final report (and associated videos, rep
 3. Control your robot arm using your motion planning and/or differential kinematics (depending on challenge) in Matlab via ROS
 
 Optional, for larger groups and/or simpler tasks: Use ROS MoveIt! for motion planning and/or inverse kinematics.
+
+To get started with using your Dynamixel servos and ROS: https://github.com/ROCO224/ROCO224/wiki/DynamixelsWithROS
