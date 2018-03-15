@@ -21,6 +21,7 @@ http://wiki.ros.org/dynamixel_controllers/Tutorials/CreatingJointPositionControl
 Now that you can read and control the dynamixels, the next step will be to set all of your id values to something reasonable. These will then be ready for you to control in your own project.
 
 You can use this handy tool to set and configure them, mixcell, which you will need to install. **Note:** Make sure the Dynamixel manager is not running while using this software.
+
 https://github.com/clebercoutof/mixcell
 
 
