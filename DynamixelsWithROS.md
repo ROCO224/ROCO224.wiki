@@ -2,7 +2,9 @@ Here is a basic step by step of what you need to do to get up and running with y
 
 Install the package:
 
+```
 sudo apt-get install ros-kinetic-dynamixel-motor
+```
 
 Ensure you have a workspace: (skip if you already have one set up that you would like to use)
 
@@ -18,5 +20,7 @@ http://wiki.ros.org/dynamixel_controllers/Tutorials/CreatingJointPositionControl
 
 Now that you can read and control the dynamixels, the next step will be to set all of your id values to something reasonable. These will then be ready for you to control in your own project.
 
-(you can use this handy tool to set and configure them, mixcell)
+You can use this handy tool to set and configure them, mixcell, which you will need to install. **Note:** Make sure the Dynamixel manager is not running while using this software.
 https://github.com/clebercoutof/mixcell
+
+
