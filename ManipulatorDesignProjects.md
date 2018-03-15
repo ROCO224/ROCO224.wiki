@@ -25,4 +25,15 @@ Follow steps below to get started:
 
 **Deadline:** Tuesday 27th of February (**updated**)
 
-The requirements and mark potential for your solution will be announced here soon...
+The projects are evaluated through your final report (and associated videos, repositories etc, see DLE document). Each project will be slightly different, as the challenges are quite diverse. However, we would like all projects to include the following, which should documented in the report, or in appendices to the report:
+
+1. Develop the forward kinematics of your robot arm, in Matlab or by hand
+    1. Table of DH parameters
+    2. Transformation mapping end-effector to base
+2. Model and simulate your robot arm with Peter Corke's Robotics Toolbox in Matlab
+    1. Demonstrate equivalence of the forward kinematic solution obtained previously (e.g. same end-effector position/orientation for a given set of joint parameters)
+    2. Demonstrate example use of differential kinematics on your arm (e.g. relating joint and Cartesian velocities)
+    3. Demonstrate example motion planning, on a task relevant to your challenge (or similar)
+3. Control your robot arm using your motion planning and/or differential kinematics (depending on challenge) in Matlab via ROS
+
+Optional, for larger groups and/or simpler tasks: Use ROS MoveIt! for motion planning and/or inverse kinematics.
